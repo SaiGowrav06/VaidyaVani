@@ -1,0 +1,17 @@
+{
+  "routine": {
+    "text": "Mujhe bukhar aur khansi hai.",
+    "text_en": "I have a fever and a cough.",
+    "symptoms": {"fever": "bukhar", "cough": "khansi"}
+  },
+  "chest": {
+    "text": "Seene mein dard hai aur paseena aa raha hai.",
+    "text_en": "I have chest pain and I am sweating.",
+    "symptoms": {"chest pain": "Seene mein dard", "sweating": "paseena"}
+  },
+  "obstetric": {
+    "text": "Main pregnant hoon aur bahut bleeding ho rahi hai.",
+    "text_en": "I am pregnant and have heavy bleeding.",
+    "symptoms": {"heavy bleeding": "bahut bleeding"}
+  }
+}
